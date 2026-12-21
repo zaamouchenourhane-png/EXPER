@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html lang="en" translate="no">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="google" content="notranslate">
+
+    <title>Experlunte - Your Wilaya. Your Opportunities. Your Future.</title>
+
+    <meta name="description" content="Discover volunteering, internships, student activities and local opportunities across Algeria with Experlunte.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css?v=17">
+</head>
+
+<body>
+
+    <!-- ===================================== -->
+    <!-- ICON SPRITE (used with <use href="#i-..."> ) -->
+    <!-- ===================================== -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+
+        <symbol id="i-pin" viewBox="0 0 24 24">
+            <path fill="currentColor" fill-rule="evenodd" d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/>
+        </symbol>
+
+        <symbol id="i-briefcase" viewBox="0 0 24 24">
+            <path fill="currentColor" d="M9 3h6a2 2 0 0 1 2 2v1h-2V5H9v1H7V5a2 2 0 0 1 2-2zM4 7h16a2 2 0 0 1 2 2v3H2V9a2 2 0 0 1 2-2zM2 13h7v1.5a1 1 0 0 0 1 1h4a1 1 0 0 0 1-1V13h7v6a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-6z"/>
+        </symbol>
+
+        <symbol id="i-chat" viewBox="0 0 24 24">
+            <path fill="currentColor" fill-rule="evenodd" d="M4 3h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-8l-5 4v-4H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM7.5 8.2a1.3 1.3 0 1 0 0 2.6 1.3 1.3 0 0 0 0-2.6zm4.5 0a1.3 1.3 0 1 0 0 2.6 1.3 1.3 0 0 0 0-2.6zm4.5 0a1.3 1.3 0 1 0 0 2.6 1.3 1.3 0 0 0 0-2.6z"/>
+        </symbol>
+
+        <symbol id="i-star" viewBox="0 0 24 24">
+            <path fill="currentColor" d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.1l-6.1 3.5 1.4-6.8-5.1-4.7 6.9-.8L12 2z"/>
+        </symbol>
+
+        <symbol id="i-heart" viewBox="0 0 24 24">
+            <path fill="currentColor" d="M12 21s-8-5.3-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.7-8 11-8 11z"/>
+        </symbol>
+
+        <symbol id="i-book" viewBox="0 0 24 24">
+            <path fill="currentColor" d="M3 5h5.5c1.3 0 2.4.4 3.1 1.2v12c-.8-.7-1.9-1-3.1-1H3V5zM21 5h-5.5c-1.3 0-2.4.4-3.1 1.2v12c.8-.7 1.9-1 3.1-1H21V5z"/>
+        </symbol>
+
+        <symbol id="i-leaf" viewBox="0 0 24 24">
+            <path fill="currentColor" d="M12 14c0-4.5 3-7.5 8.5-7.5 0 4.8-3.2 7.8-8.5 7.5zM12 16c0-3.2-2-5.6-7.5-5.6 0 3.8 2.6 5.9 7.5 5.6zM11 15h2v7h-2z"/>
+        </symbol>
+
+        <symbol id="i-calendar" viewBox="0 0 24 24">
+            <path fill="currentColor" fill-rule="evenodd" d="M7 2h2v2h6V2h2v2h2.5A2.5 2.5 0 0 1 22 6.5v13a2.5 2.5 0 0 1-2.5 2.5h-15A2.5 2.5 0 0 1 2 19.5v-13A2.5 2.5 0 0 1 4.5 4H7V2zM4 9.5V20h16V9.5H4zm3 3h2.5V15H7v-2.5zm3.75 0h2.5V15h-2.5v-2.5zm3.75 0H17V15h-2.5v-2.5zM7 16.5h2.5V19H7v-2.5zm3.75 0h2.5V19h-2.5v-2.5z"/>
+        </symbol>
+
+        <symbol id="i-users" viewBox="0 0 24 24">
+            <path fill="currentColor" d="M12 11a3.2 3.2 0 1 0 0-6.4 3.2 3.2 0 0 0 0 6.4zM4.5 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zM19.5 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zM12 12.5c-3.3 0-6 1.7-6 4V19h12v-2.5c0-2.3-2.7-4-6-4zM4.5 13c-2 .2-3.5 1.3-3.5 3v2h3.5v-2c0-1.2.4-2.2 1.1-3-.4-.1-.7-.1-1.1-.1zM19.5 13c2 .2 3.5 1.3 3.5 3v2h-3.5v-2c0-1.2-.4-2.2-1.1-3 .4-.1.7-.1 1.1-.1z"/>
+        </symbol>
+
+        <symbol id="i-search" viewBox="0 0 24 24">
+            <path fill="currentColor" fill-rule="evenodd" d="M10.5 3a7.5 7.5 0 1 0 4.6 13.4l4.5 4.5 1.4-1.4-4.5-4.5A7.5 7.5 0 0 0 10.5 3zm0 2a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11z"/>
+        </symbol>
+
+        <symbol id="i-award" viewBox="0 0 24 24">
+            <path fill="currentColor" fill-rule="evenodd" d="M12 2a7.5 7.5 0 1 0 0 15 7.5 7.5 0 0 0 0-15zm0 3.8l1.4 2.9 3.2.5-2.3 2.2.5 3.2L12 13.1l-2.8 1.5.5-3.2-2.3-2.2 3.2-.5L12 5.8zM7.6 16.4L6 22l6-2.9 6 2.9-1.6-5.6a9.3 9.3 0 0 1-8.8 0z"/>
+        </symbol>
+
+    </svg>
+
+
+    <!-- 1. Header -->
+    <header class="site-header">
+        <div class="header-inner">
+
+            <a href="index.html" class="logo" aria-label="Experlunte">
+                <img class="logo-img" src="logo.png" alt="" aria-hidden="true">
+                <span class="logo-text">Exper<b>lunte</b></span>
+            </a>
+
+            <nav class="main-nav" id="mainNav" aria-label="Main">
+                <a class="nav-pill" href="#home" data-ux="nav.home">Home</a>
+                <a class="nav-pill" href="#about" data-ux="nav.about">About</a>
+                <a class="nav-pill" href="#how-it-works" data-ux="nav.how">How it works</a>
+                <a class="nav-pill" href="#categories" data-ux="nav.explore">Explore</a>
+            </nav>
+
+            <div class="language">
+                <select id="language" aria-label="Language" data-i18n-aria-label="header.language">
+                    <option value="en">English</option>
+                    <option value="ar">العربية</option>
+                    <option value="fr">Français</option>
+                </select>
+            </div>
+
+            <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="Menu" data-ux-label="nav.menu"><span></span></button>
+
+        </div>
+    </header>
+
+
+    <!-- 2. Hero Section -->
+    <section class="panel hero" id="home">
+
+        <div class="hero-inner">
+
+            <div class="hero-main">
+
+                <h1 data-i18n="hero.title">Your Wilaya. Your <span class="accent">Opportunities. Your Future.</span></h1>
+
+                <p class="hero-tagline" data-i18n="hero.tagline">Explore Today,  <span class="accent"> Build Your Future </span> in Algeria.</p>
+
+            </div>
+
+            <p class="hero-text" data-i18n="hero.text">Explore opportunities across Algeria, connect with local initiatives, develop practical skills, and gain experience that brings you closer to your career goals.</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- 3. About Us -->
+    <section class="panel about" id="about">
+
+        <div class="about-card">
+
+            <h2 class="section-title" data-i18n="about.title">About <span class="accent">Experlunte</span></h2>
+
+            <div class="title-divider" aria-hidden="true">
+                <svg class="ico"><use href="#i-heart"/></svg>
+            </div>
+
+            <p class="about-text" data-i18n="about.text">Experlunte is a platform created to help Algerian students and young people discover opportunities beyond the classroom. From volunteering initiatives and internships to university activities, exhibitions, and local events, Experlunte brings opportunities from different Algerian wilayas closer to those who want to learn, participate, and gain practical experience. Whether you are a university student looking to develop your skills or a young person searching for your first experience, your next step can start right here.</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- 4. How It Works -->
+    <section class="panel how-it-works" id="how-it-works">
+
+        <div class="section-head head-right">
+
+            <h2 class="section-title" data-i18n="how.title">How It <span class="accent">Works</span></h2>
+
+            <div class="title-divider" aria-hidden="true">
+                <svg class="ico"><use href="#i-heart"/></svg>
+            </div>
+
+            <p class="section-description" data-i18n="how.description">Discover how Experlunte helps people participate in volunteering activities.</p>
+
+        </div>
+
+        <div class="steps">
+
+            <div class="step" role="button" tabindex="0" data-step-action="discover">
+
+                <div class="step-number">1</div>
+
+                <h3 data-i18n="how.step1.title">Discover</h3>
+
+                <span class="mini-line"></span>
+
+                <p data-i18n="how.step1.text">Explore volunteer opportunities, volunteers and events.</p>
+
+                <svg class="step-icon" aria-hidden="true"><use href="#i-search"/></svg>
+
+                <span class="step-cta" data-ux="step1.cta"></span>
+
+            </div>
+
+
+            <div class="step" role="button" tabindex="0" data-step-action="participate">
+
+                <div class="step-number">2</div>
+
+                <h3 data-i18n="how.step2.title">Participate</h3>
+
+                <span class="mini-line"></span>
+
+                <p data-i18n="how.step2.text">Find activities and take part in volunteering experiences.</p>
+
+                <svg class="step-icon" aria-hidden="true"><use href="#i-users"/></svg>
+
+                <span class="step-cta" data-ux="step2.cta"></span>
+
+            </div>
+
+
+            <div class="step" role="button" tabindex="0" data-step-action="gain">
+
+                <div class="step-number">3</div>
+
+                <h3 data-i18n="how.step3.title">Gain Experience</h3>
+
+                <span class="mini-line"></span>
+
+                <p data-i18n="how.step3.text">Develop your skills and gain valuable practical experience.</p>
+
+                <svg class="step-icon" aria-hidden="true"><use href="#i-award"/></svg>
+
+                <span class="step-cta" data-ux="step3.cta"></span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- 5. Explore Experlunte -->
+    <section class="panel categories" id="categories">
+
+        <div class="section-head head-right">
+
+            <h2 class="section-title" data-i18n="explore.title">Explore <span class="accent">Experlunte</span></h2>
+
+            <div class="title-divider" aria-hidden="true">
+                <svg class="ico"><use href="#i-heart"/></svg>
+            </div>
+
+            <p class="section-description" data-i18n="explore.description">Discover the different sections of our platform.</p>
+
+        </div>
+
+        <div class="category-grid">
+
+
+            <!-- Volunteer Opportunities Card -->
+            <a href="#opportunities-list"
+               class="category-card"
+               id="opportunitiesLink">
+
+                <img src="opportunities.png"
+                     alt="Volunteer Opportunities" data-i18n-alt="explore.opportunities.alt">
+
+                <div class="category-info">
+
+                    <div class="card-head">
+                        <span class="icon-circle"><svg aria-hidden="true"><use href="#i-search"/></svg></span>
+                        <h3 data-i18n="explore.opportunities.title">Volunteer Opportunities</h3>
+                    </div>
+
+                    <span class="card-count" data-count="opportunities" hidden></span>
+
+                    <span class="mini-line"></span>
+
+                    <p data-i18n="explore.opportunities.text">Discover available volunteering opportunities and take part in meaningful activities.</p>
+
+                    <span class="card-btn" data-i18n="explore.browse">Browse listings →</span>
+
+                </div>
+
+            </a>
+
+
+            <!-- Volunteers Card -->
+            <a href="#volunteers-list"
+               class="category-card"
+               id="volunteersLink">
+
+                <img src="volunteers.png"
+                     alt="Volunteers" data-i18n-alt="explore.volunteers.alt">
+
+                <div class="category-info">
+
+                    <div class="card-head">
+                        <span class="icon-circle"><svg aria-hidden="true"><use href="#i-users"/></svg></span>
+                        <h3 data-i18n="explore.volunteers.title">Volunteers</h3>
+                    </div>
+
+                    <span class="card-count" data-count="volunteers" hidden></span>
+
+                    <span class="mini-line"></span>
+
+                    <p data-i18n="explore.volunteers.text">Discover volunteers and their interests, skills and volunteering announcements.</p>
+
+                    <span class="card-btn" data-i18n="explore.browse">Browse listings →</span>
+
+                </div>
+
+            </a>
+
+
+            <!-- Events Card -->
+            <a href="#events-list"
+               class="category-card"
+               id="eventsLink">
+
+                <img src="event.png"
+                     alt="Events" data-i18n-alt="explore.events.alt">
+
+                <div class="category-info">
+
+                    <div class="card-head">
+                        <span class="icon-circle"><svg aria-hidden="true"><use href="#i-calendar"/></svg></span>
+                        <h3 data-i18n="explore.events.title">Events</h3>
+                    </div>
+
+                    <span class="card-count" data-count="events" hidden></span>
+
+                    <span class="mini-line"></span>
+
+                    <p data-i18n="explore.events.text">Explore exhibitions, forums and community events.</p>
+
+                    <span class="card-btn" data-i18n="explore.browse">Browse listings →</span>
+
+                </div>
+
+            </a>
+
+            <!-- Internships Card -->
+            <a href="#internships-list"
+               class="category-card"
+               id="internshipsLink">
+
+                <img src="internships.png"
+                     alt="Internships" data-i18n-alt="explore.internships.alt">
+
+                <div class="category-info">
+
+                    <div class="card-head">
+                        <span class="icon-circle"><svg aria-hidden="true"><use href="#i-briefcase"/></svg></span>
+                        <h3 data-i18n="explore.internships.title">Internships</h3>
+                    </div>
+
+                    <span class="card-count" data-count="internships" hidden></span>
+
+                    <span class="mini-line"></span>
+
+                    <p data-i18n="explore.internships.text">Find internship opportunities and gain professional experience in your field.</p>
+
+                    <span class="card-btn" data-i18n="explore.browse">Browse listings →</span>
+
+                </div>
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================================= -->
+    <!-- 6. VOLUNTEER OPPORTUNITIES SECTION -->
+    <!-- ================================= -->
+
+    <section class="panel opportunities-section"
+             id="opportunities-list"
+             hidden>
+
+        <h2 class="section-title" data-i18n="opportunities.title">
+            Available <span class="accent">Volunteer</span> Opportunities
+        </h2>
+
+        <p class="section-description" data-i18n="opportunities.description">Discover available opportunities and find your next volunteering experience.</p>
+
+
+        <!-- Publish Button -->
+        <div class="publish-container">
+
+            <button type="button" id="showFormBtn" data-i18n="opportunities.publishButton">+ Publish an Opportunity</button>
+
+        </div>
+
+
+        <!-- Publish Opportunity Form -->
+        <form id="opportunityForm"
+              class="opportunity-form"
+              enctype="multipart/form-data"
+              hidden>
+
+            <h3 data-i18n="opportunities.formTitle">Publish a New Opportunity</h3>
+
+
+            <label for="opportunityTitle" data-i18n="form.adTitle">Ad Title</label>
+
+            <input type="text"
+                   id="opportunityTitle"
+                   placeholder="Enter advertisement title"
+                   required
+                   data-i18n-placeholder="placeholder.adTitle">
+
+
+            <label for="opportunityLocation" data-i18n="form.wilaya">Wilaya</label>
+
+            <input type="text"
+                   id="opportunityLocation"
+                   placeholder="Enter your wilaya"
+                   required
+                   data-i18n-placeholder="placeholder.wilaya">
+
+
+            <label for="opportunityCategory" data-i18n="form.field">Field / Domain</label>
+
+            <input type="text"
+                   id="opportunityCategory"
+                   placeholder="Enter the volunteering field"
+                   required
+                   data-i18n-placeholder="placeholder.volunteeringField">
+
+
+            <label for="opportunityDescription" data-i18n="form.description">Description</label>
+
+            <textarea id="opportunityDescription"
+                      placeholder="Write your advertisement..."
+                      rows="5"
+                      required
+                      data-i18n-placeholder="placeholder.adDescription"></textarea>
+
+
+            <label for="opportunityContact" data-i18n="form.contact">Contact (phone or email)</label>
+
+            <input type="text"
+                   id="opportunityContact"
+                   dir="auto"
+                   maxlength="150"
+                   placeholder="Phone number or email address"
+                   required
+                   data-i18n-placeholder="placeholder.contact">
+
+
+            <label for="opportunityExpires" data-i18n="ext.expires">Expiration date</label>
+
+            <input type="date"
+                   id="opportunityExpires"
+                   required>
+
+            <small class="form-hint" data-i18n="ext.expiresHint">Your announcement disappears automatically from the website after this date.</small>
+
+
+            <label for="opportunityOrgName" data-i18n="ext.orgName">Organisation name (optional)</label>
+
+            <input type="text"
+                   id="opportunityOrgName"
+                   maxlength="180"
+                   dir="auto"
+                   placeholder="Name of your organisation"
+                   data-i18n-placeholder="ext.orgNamePlaceholder">
+
+
+            <label for="opportunityOrgDoc" data-i18n="ext.orgDoc">Verification document (optional)</label>
+
+            <input type="file"
+                   id="opportunityOrgDoc"
+                   accept="application/pdf,image/png,image/jpeg">
+
+            <small class="form-hint" data-i18n="ext.orgHint">To request the "Verified organisation" badge, add a proof document (PDF, JPG or PNG, max 5 MB). Every request is reviewed by an administrator; nothing is verified automatically.</small>
+
+
+            <label for="opportunityImage" data-i18n="form.image">Image (Optional)</label>
+
+            <input type="file"
+                   id="opportunityImage"
+                   accept="image/*">
+
+
+            <button type="submit" data-i18n="form.publish">Publish</button>
+
+            <button type="button" id="cancelFormBtn" data-i18n="form.cancel">Cancel</button>
+
+        </form>
+
+
+        <!-- Opportunity Advertisements -->
+        <div class="category-grid" id="opportunityGrid">
+
+            <!-- Cards are loaded from the database (script.js) -->
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ======================= -->
+    <!-- 7. VOLUNTEERS SECTION -->
+    <!-- ======================= -->
+
+    <section class="panel opportunities-section"
+             id="volunteers-list"
+             hidden>
+
+        <h2 class="section-title" data-i18n="volunteers.title">
+            Available <span class="accent">Volunteers</span>
+        </h2>
+
+        <p class="section-description" data-i18n="volunteers.description">Discover volunteers, their skills, interests and volunteering announcements.</p>
+
+
+        <!-- Publish Button -->
+        <div class="publish-container">
+
+            <button type="button" id="showVolunteerFormBtn" data-i18n="volunteers.publishButton">+ Publish a Volunteer Announcement</button>
+
+        </div>
+
+
+        <!-- Publish Volunteer Form -->
+        <form id="volunteerForm"
+              class="opportunity-form"
+              enctype="multipart/form-data"
+              hidden>
+
+            <h3 data-i18n="volunteers.formTitle">Publish a Volunteer Announcement</h3>
+
+
+            <label for="volunteerName" data-i18n="form.adTitle">Ad Title</label>
+
+            <input type="text"
+                   id="volunteerName"
+                   placeholder="Enter advertisement title"
+                   required
+                   data-i18n-placeholder="placeholder.adTitle">
+
+
+            <label for="volunteerLocation" data-i18n="form.wilaya">Wilaya</label>
+
+            <input type="text"
+                   id="volunteerLocation"
+                   placeholder="Enter your wilaya"
+                   required
+                   data-i18n-placeholder="placeholder.wilaya">
+
+
+            <label for="volunteerSkills" data-i18n="form.field">Field / Domain</label>
+
+            <input type="text"
+                   id="volunteerSkills"
+                   placeholder="Enter the volunteering field"
+                   required
+                   data-i18n-placeholder="placeholder.volunteeringField">
+
+
+            <label for="volunteerDescription" data-i18n="form.description">Description</label>
+
+            <textarea id="volunteerDescription"
+                      rows="5"
+                      placeholder="Write your advertisement..."
+                      required
+                      data-i18n-placeholder="placeholder.adDescription"></textarea>
+
+
+            <label for="volunteerContact" data-i18n="form.contact">Contact (phone or email)</label>
+
+            <input type="text"
+                   id="volunteerContact"
+                   dir="auto"
+                   maxlength="150"
+                   placeholder="Phone number or email address"
+                   required
+                   data-i18n-placeholder="placeholder.contact">
+
+
+            <label for="volunteerExpires" data-i18n="ext.expires">Expiration date</label>
+
+            <input type="date"
+                   id="volunteerExpires"
+                   required>
+
+            <small class="form-hint" data-i18n="ext.expiresHint">Your announcement disappears automatically from the website after this date.</small>
+
+            <label for="volunteerImage" data-i18n="form.image">Image (Optional)</label>
+
+            <input type="file"
+                   id="volunteerImage"
+                   accept="image/*">
+
+
+            <button type="submit" data-i18n="form.publish">Publish</button>
+
+            <button type="button" id="cancelVolunteerFormBtn" data-i18n="form.cancel">Cancel</button>
+
+        </form>
+
+
+        <!-- Volunteer Announcements -->
+        <div class="category-grid" id="volunteerGrid">
+
+            <!-- Cards are loaded from the database (script.js) -->
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ======================= -->
+    <!-- 8. EVENTS SECTION -->
+    <!-- ======================= -->
+
+    <section class="panel opportunities-section"
+             id="events-list"
+             hidden>
+
+        <h2 class="section-title" data-i18n="events.title">
+            Available <span class="accent">Events</span>
+        </h2>
+
+        <p class="section-description" data-i18n="events.description">Explore exhibitions, forums and community events.</p>
+
+
+        <!-- Publish Button -->
+        <div class="publish-container">
+
+            <button type="button" id="showEventFormBtn" data-i18n="events.publishButton">+ Publish an Event</button>
+
+        </div>
+
+
+        <!-- Publish Event Form -->
+        <form id="eventForm"
+              class="opportunity-form"
+              enctype="multipart/form-data"
+              hidden>
+
+            <h3 data-i18n="events.formTitle">Publish a New Event</h3>
+
+
+            <label for="eventTitle" data-i18n="form.adTitle">Ad Title</label>
+
+            <input type="text"
+                   id="eventTitle"
+                   placeholder="Enter advertisement title"
+                   required
+                   data-i18n-placeholder="placeholder.adTitle">
+
+
+            <label for="eventLocation" data-i18n="form.wilaya">Wilaya</label>
+
+            <input type="text"
+                   id="eventLocation"
+                   placeholder="Enter your wilaya"
+                   required
+                   data-i18n-placeholder="placeholder.wilaya">
+
+
+            <label for="eventType" data-i18n="form.field">Field / Domain</label>
+
+            <input type="text"
+                   id="eventType"
+                   placeholder="Enter the event field"
+                   required
+                   data-i18n-placeholder="placeholder.eventField">
+
+
+            <label for="eventDate" data-i18n="form.date">Date</label>
+
+            <input type="date"
+                   id="eventDate"
+                   required>
+
+
+            <label for="eventDescription" data-i18n="form.description">Description</label>
+
+            <textarea id="eventDescription"
+                      rows="5"
+                      placeholder="Write your event description..."
+                      required
+                      data-i18n-placeholder="placeholder.eventDescription"></textarea>
+
+
+            <label for="eventContact" data-i18n="form.contact">Contact (phone or email)</label>
+
+            <input type="text"
+                   id="eventContact"
+                   dir="auto"
+                   maxlength="150"
+                   placeholder="Phone number or email address"
+                   required
+                   data-i18n-placeholder="placeholder.contact">
+
+
+            <label for="eventExpires" data-i18n="ext.expires">Expiration date</label>
+
+            <input type="date"
+                   id="eventExpires"
+                   required>
+
+            <small class="form-hint" data-i18n="ext.expiresHint">Your announcement disappears automatically from the website after this date.</small>
+
+
+            <label for="eventOrgName" data-i18n="ext.orgName">Organisation name (optional)</label>
+
+            <input type="text"
+                   id="eventOrgName"
+                   maxlength="180"
+                   dir="auto"
+                   placeholder="Name of your organisation"
+                   data-i18n-placeholder="ext.orgNamePlaceholder">
+
+
+            <label for="eventOrgDoc" data-i18n="ext.orgDoc">Verification document (optional)</label>
+
+            <input type="file"
+                   id="eventOrgDoc"
+                   accept="application/pdf,image/png,image/jpeg">
+
+            <small class="form-hint" data-i18n="ext.orgHint">To request the "Verified organisation" badge, add a proof document (PDF, JPG or PNG, max 5 MB). Every request is reviewed by an administrator; nothing is verified automatically.</small>
+
+
+            <label for="eventImage" data-i18n="form.image">Image (Optional)</label>
+
+            <input type="file"
+                   id="eventImage"
+                   accept="image/*">
+
+
+            <button type="submit" data-i18n="form.publish">Publish</button>
+
+            <button type="button" id="cancelEventFormBtn" data-i18n="form.cancel">Cancel</button>
+
+        </form>
+
+
+        <!-- Events List -->
+        <div class="category-grid" id="eventGrid">
+
+            <!-- Cards are loaded from the database (script.js) -->
+
+        </div>
+
+    </section>
+
+
+    <!-- ======================= -->
+    <!-- 9. INTERNSHIPS SECTION -->
+    <!-- ======================= -->
+
+    <section class="panel opportunities-section"
+             id="internships-list"
+             hidden>
+
+        <h2 class="section-title" data-i18n="internships.title">
+            Available <span class="accent">Internships</span>
+        </h2>
+
+        <p class="section-description" data-i18n="internships.description">Discover internship offers and find the right placement to start your career.</p>
+
+
+        <!-- Publish Button -->
+        <div class="publish-container">
+
+            <button type="button" id="showInternshipFormBtn" data-i18n="internships.publishButton">+ Publish an Internship</button>
+
+        </div>
+
+
+        <!-- Publish Internship Form -->
+        <form id="internshipForm"
+              class="opportunity-form"
+              enctype="multipart/form-data"
+              hidden>
+
+            <h3 data-i18n="internships.formTitle">Publish a New Internship</h3>
+
+
+            <label for="internshipTitle" data-i18n="form.adTitle">Ad Title</label>
+
+            <input type="text"
+                   id="internshipTitle"
+                   placeholder="Enter advertisement title"
+                   required
+                   data-i18n-placeholder="placeholder.adTitle">
+
+
+            <label for="internshipLocation" data-i18n="form.wilaya">Wilaya</label>
+
+            <input type="text"
+                   id="internshipLocation"
+                   placeholder="Enter your wilaya"
+                   required
+                   data-i18n-placeholder="placeholder.wilaya">
+
+
+            <label for="internshipField" data-i18n="form.field">Field / Domain</label>
+
+            <input type="text"
+                   id="internshipField"
+                   placeholder="Enter the internship field"
+                   required
+                   data-i18n-placeholder="placeholder.internshipField">
+
+
+            <label for="internshipDescription" data-i18n="form.description">Description</label>
+
+            <textarea id="internshipDescription"
+                      rows="5"
+                      placeholder="Write your advertisement..."
+                      required
+                      data-i18n-placeholder="placeholder.adDescription"></textarea>
+
+
+            <label for="internshipContact" data-i18n="form.contact">Contact (phone or email)</label>
+
+            <input type="text"
+                   id="internshipContact"
+                   dir="auto"
+                   maxlength="150"
+                   placeholder="Phone number or email address"
+                   required
+                   data-i18n-placeholder="placeholder.contact">
+
+
+            <label for="internshipExpires" data-i18n="ext.expires">Expiration date</label>
+
+            <input type="date"
+                   id="internshipExpires"
+                   required>
+
+            <small class="form-hint" data-i18n="ext.expiresHint">Your announcement disappears automatically from the website after this date.</small>
+
+
+            <label for="internshipOrgName" data-i18n="ext.orgName">Organisation name (optional)</label>
+
+            <input type="text"
+                   id="internshipOrgName"
+                   maxlength="180"
+                   dir="auto"
+                   placeholder="Name of your organisation"
+                   data-i18n-placeholder="ext.orgNamePlaceholder">
+
+
+            <label for="internshipOrgDoc" data-i18n="ext.orgDoc">Verification document (optional)</label>
+
+            <input type="file"
+                   id="internshipOrgDoc"
+                   accept="application/pdf,image/png,image/jpeg">
+
+            <small class="form-hint" data-i18n="ext.orgHint">To request the "Verified organisation" badge, add a proof document (PDF, JPG or PNG, max 5 MB). Every request is reviewed by an administrator; nothing is verified automatically.</small>
+
+
+            <label for="internshipImage" data-i18n="form.image">Image (Optional)</label>
+
+            <input type="file"
+                   id="internshipImage"
+                   accept="image/*">
+
+
+            <button type="submit" data-i18n="form.publish">Publish</button>
+
+            <button type="button" id="cancelInternshipFormBtn" data-i18n="form.cancel">Cancel</button>
+
+        </form>
+
+
+        <!-- Internship Announcements (loaded from the database) -->
+        <div class="category-grid" id="internshipGrid">
+
+        </div>
+
+    </section>
+
+
+    <!-- ======================= -->
+    <!-- 10. FOOTER -->
+    <!-- ======================= -->
+
+    <footer class="site-footer" id="siteFooter">
+
+        <div class="footer-inner">
+
+            <div class="footer-col footer-about">
+
+                <a href="#home" class="footer-logo" aria-label="Experlunte">
+                    <img class="logo-img" src="logo.png" alt="" aria-hidden="true">
+                    <span class="logo-text">Exper<b>lunte</b></span>
+                </a>
+
+                <h3 data-i18n="footer.aboutTitle">About Experlunte</h3>
+
+                <p data-i18n="footer.aboutText">Experlunte helps people discover volunteering opportunities, internships, and events while connecting people with available opportunities.</p>
+
+            </div>
+
+
+            <nav class="footer-col" aria-labelledby="footerNavTitle">
+
+                <h3 id="footerNavTitle" data-i18n="footer.navTitle">Navigation</h3>
+
+                <ul>
+                    <li><a href="#home" data-i18n="footer.home">Home</a></li>
+                    <li><a href="#categories" data-i18n="footer.explore">Explore</a></li>
+                    <li><a href="#about" data-i18n="footer.about">About</a></li>
+                    <li><a href="#how-it-works" data-i18n="footer.how">How it works?</a></li>
+                </ul>
+
+            </nav>
+
+
+            <nav class="footer-col" aria-labelledby="footerCatTitle">
+
+                <h3 id="footerCatTitle" data-i18n="footer.catTitle">Our categories</h3>
+
+                <ul>
+                    <li><a href="#opportunities-list" data-open-section="opportunitiesLink" data-i18n="footer.volunteering">Volunteering</a></li>
+                    <li><a href="#internships-list" data-open-section="internshipsLink" data-i18n="footer.internships">Internships</a></li>
+                    <li><a href="#events-list" data-open-section="eventsLink" data-i18n="footer.events">Events</a></li>
+                    <li><a href="#volunteers-list" data-open-section="volunteersLink" data-i18n="footer.volunteers">Volunteers</a></li>
+                </ul>
+
+            </nav>
+
+
+            <div class="footer-col">
+
+                <h3 data-i18n="footer.infoTitle">Information</h3>
+
+                <ul>
+                    <li><button type="button" class="footer-link-btn" data-policy="privacy" data-i18n="footer.privacy">Privacy policy</button></li>
+                    <li><button type="button" class="footer-link-btn" data-policy="terms" data-i18n="footer.terms">Terms of use</button></li>
+                </ul>
+
+            </div>
+
+
+            <div class="footer-col">
+
+                <h3 data-i18n="footer.contactTitle">Contact</h3>
+
+                <ul>
+                    <li><a href="mailto:nourhaneadmin@gmail.com" dir="ltr">nourhaneadmin@gmail.com</a></li>
+                </ul>
+
+            </div>
+
+        </div>
+
+        <p class="footer-copy" data-i18n="footer.rights">© 2026 Experlunte. All rights reserved.</p>
+
+    </footer>
+
+
+<script src="script.js?v=17"></script>
+</body>
+</html>
